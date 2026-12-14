@@ -1,0 +1,11 @@
+Raw queue rows, PJM cost rows, non-ISO study rows: 38201 1127 2104
+PJM research archive study rows, unique project IDs, overlap with PJM cost workbook: 7492 4174 1025
+PJM Counter({'matched': 921, 'conflicting_fields': 193, 'ID_not_found': 13}) Counter({'PJM_linkage_only': 649})
+BPA Counter({'matched': 237, 'conflicting_fields': 53, 'missing_or_grouped_id': 6}) Counter({'linkage_excluded': 37, 'selected_study': 26, 'other_study': 18, 'study_date_or_revision_excluded': 1})
+PAC Counter({'matched': 711, 'conflicting_fields': 386, 'missing_or_grouped_id': 19, 'ID_not_found': 1}) Counter({'linkage_excluded': 390, 'selected_study': 207, 'conflicting_first_studies': 36, 'study_date_or_revision_excluded': 32, 'other_study': 19})
+DEC Counter({'missing_or_grouped_id': 94, 'matched': 66, 'ID_not_found': 27}) Counter({'linkage_excluded': 66, 'selected_study': 24, 'study_date_or_revision_excluded': 11, 'other_study': 1})
+DEF Counter({'matched': 157, 'conflicting_fields': 44, 'ID_not_found': 3}) Counter({'selected_study': 99, 'linkage_excluded': 41, 'study_date_or_revision_excluded': 33, 'conflicting_first_studies': 2, 'generation_or_region_excluded': 1, 'other_study': 1})
+DEP Counter({'missing_or_grouped_id': 144, 'conflicting_fields': 126, 'matched': 25, 'ID_not_found': 5}) Counter({'linkage_excluded': 216})
+Selected status: Counter({'withdrawn': 246, 'operational': 72, 'active': 32, 'suspended': 6})
+Selected timing: Counter({'missing_event_or_study_date': 299, 'dated_event_or_censoring': 57})
+[{'region': 'West', 'benchmark_plants': 70, 'benchmark_mw_ac': 4221.3949999999995, 'capacity_factor': 0.2811966745313865, 'market_value_usd_mwh': 31.51957589441774, 'capex_usd_kw': 1590.0}, {'region': 'Southeast', 'benchmark_plants': 163, 'benchmark_mw_ac': 10829.486, 'capacity_factor': 0.22293202913592092, 'market_value_usd_mwh': 48.891144836371964, 'capex_usd_kw': 1590.0}]

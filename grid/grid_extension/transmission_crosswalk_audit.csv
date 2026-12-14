@@ -1,0 +1,9 @@
+audit,upgrade_id,match_rows,substation_id,relationship
+exact_upgrade_id,n4717,0,,exact ID query
+exact_upgrade_id,n4718,0,,exact ID query
+exact_upgrade_id,n4719,0,,exact ID query
+exact_upgrade_id,n5933,0,,exact ID query
+common_POI_substation,b1331,1,2022,same substation only
+common_POI_substation,b2126,1,2022,same substation only
+common_POI_substation,s1148,1,2022,same substation only
+common_POI_substation,s1148,1,2050,same substation only

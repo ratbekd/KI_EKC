@@ -1,0 +1,101 @@
+
+Contemporaneous current technology mix:
+              outcome    N  countries  activation_coef_pp  activation_se  activation_p  activation_q_BH
+low_carbon_share_elec 4558        164           31.268116      11.102152      0.004856         0.008499
+      coal_share_elec 4264        163          -28.456542       8.800802      0.001223         0.004281
+   nuclear_share_elec 4498        162          -11.565689       4.886393      0.017937         0.025112
+     hydro_share_elec 4489        164            8.759272      10.153545      0.388313         0.388313
+      wind_share_elec 4397        163           19.013179       4.138933      0.000004         0.000030
+     solar_share_elec 4555        164            3.805591       2.207305      0.084692         0.098807
+carbon_intensity_elec 4059        164         -287.737434      93.770424      0.002151         0.005019
+
+Full-sample Lambda_C and future adoption:
+ horizon_years           outcome    N  activation_coef_pp  activation_se  activation_p  activation_q_BH
+             5     d_lowcarbon_5 3449           38.691518       8.917376  1.432037e-05     4.296110e-05
+             5  coal_reduction_5 3449           32.574914       6.099732  9.274982e-08     5.564989e-07
+             5       d_nuclear_5 3417            1.995240       3.232251  5.370426e-01     5.370426e-01
+             5         d_hydro_5 3385           21.693159       7.158129  2.440986e-03     3.661479e-03
+             5          d_wind_5 3275            7.301519       2.407674  2.424542e-03     3.661479e-03
+             5         d_solar_5 3446            4.105223       2.088693  4.936214e-02     5.923457e-02
+            10    d_lowcarbon_10 2634           48.983321      13.435913  2.666640e-04     7.999921e-04
+            10 coal_reduction_10 2634           49.496763      10.433963  2.097331e-06     1.258399e-05
+            10      d_nuclear_10 2608            3.790520       8.051352  6.377886e-01     6.377886e-01
+            10        d_hydro_10 2577           17.813409       9.314011  5.580709e-02     6.696851e-02
+            10         d_wind_10 2460           15.100378       4.314075  4.648069e-04     9.296138e-04
+            10        d_solar_10 2631            9.108473       3.354508  6.621715e-03     9.932573e-03
+
+Strict pre-period holdout current technology mix:
+              outcome    N  activation_coef_pp  activation_se  activation_p  activation_q_BH
+low_carbon_share_elec 3767          -45.254950      13.588519  8.672716e-04     1.517725e-03
+      coal_share_elec 3733           39.196304       6.904941  1.374309e-08     9.620166e-08
+   nuclear_share_elec 3707            7.681415       3.170161  1.539139e-02     2.154794e-02
+     hydro_share_elec 3698          -17.917269       8.176996  2.843877e-02     3.317856e-02
+      wind_share_elec 3599          -23.173660       5.570711  3.183721e-05     7.428682e-05
+     solar_share_elec 3764           -2.297247       3.678050  5.322449e-01     5.322449e-01
+carbon_intensity_elec 3746          380.569868      88.035795  1.539921e-05     5.389723e-05
+
+Strict pre-period holdout future adoption:
+ horizon_years           outcome    N  activation_coef_pp  activation_se  activation_p  activation_q_BH
+             5     d_lowcarbon_5 2918          -23.086042      14.820445  1.193006e-01         0.238601
+             5  coal_reduction_5 2918          -36.857139       7.489154  8.592627e-07         0.000005
+             5       d_nuclear_5 2886           -7.184549       5.444958  1.870065e-01         0.280510
+             5         d_hydro_5 2864          -15.240131       9.643431  1.140235e-01         0.238601
+             5          d_wind_5 2780           -4.861268       4.281833  2.562396e-01         0.298216
+             5         d_solar_5 2915            4.772709       4.587966  2.982160e-01         0.298216
+            10    d_lowcarbon_10 2103           -1.720467      24.675507  9.444136e-01         0.944414
+            10 coal_reduction_10 2103          -40.606300      15.707152  9.731948e-03         0.058392
+            10      d_nuclear_10 2077           -5.515684       5.382946  3.055241e-01         0.611048
+            10        d_hydro_10 2064          -12.452594      18.646480  5.042450e-01         0.756368
+            10         d_wind_10 1980           -2.573945       7.345810  7.260413e-01         0.871250
+            10        d_solar_10 2100           17.047544       8.802657  5.278983e-02         0.158369
+
+Actual prior adoption and subsequent intensity:
+                  outcome                     model            regressor      coef       se        p    N  countries  within_R2        SSR
+            d_lnCI_future plus_prior_clean_adoption prior_clean_adoption  0.000087 0.000465 0.851506 3020        163   0.334381  31.455678
+            d_lnCI_future plus_prior_coal_reduction prior_coal_reduction  0.001496 0.000816 0.066583 2795        163   0.338923  29.147190
+            d_lnEI_future plus_prior_clean_adoption prior_clean_adoption  0.000737 0.000730 0.312866 3020        163   0.350780  43.625440
+            d_lnEI_future plus_prior_coal_reduction prior_coal_reduction -0.000757 0.001056 0.473042 2795        163   0.351392  38.792621
+d_lnCI_electricity_future plus_prior_clean_adoption prior_clean_adoption  0.001471 0.002118 0.487509 2810        164   0.189193 120.833706
+d_lnCI_electricity_future plus_prior_coal_reduction prior_coal_reduction  0.005017 0.001888 0.007877 2585        164   0.202430 110.787892
+
+Pre-period parameters: {
+  "train_start": 1965,
+  "train_end": 1999,
+  "N": 3997,
+  "countries": 162,
+  "tau_fixed": 1.0,
+  "theta_C": 0.16825051267491206,
+  "mu_C": 3.8628659945493395,
+  "gamma_C": 0.1180068786052291,
+  "se_theta_C": 0.4558232417785325,
+  "se_mu_C": 3.27816512004656,
+  "se_gamma_C": 0.16670279823400527,
+  "SSR": 338.0214864281389,
+  "success": true,
+  "optimizer_message": "`ftol` termination condition is satisfied."
+}
+
+Run metadata: {
+  "energy_file": "../data/owid-energy-data.csv",
+  "energy_sha256": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76",
+  "activation_file": "../output/v1432/system_dispersion/fitted_activity_activation_shares.csv",
+  "activation_sha256": "145fe7726b6efb3cfabf91bd032dcaf2132ca5dfae1750ac85cb2451419fd969",
+  "legacy_co2_file": "../data/owid-co2-data.csv",
+  "legacy_co2_sha256": "300fb68fe6b0d514ed7f5cf773df77d7e24a495438d84b76e2f39eba1584a0f7",
+  "energy_rows_1980_2022": 9171,
+  "energy_activation_overlap_rows": 5358,
+  "overlap_countries": 164,
+  "energy_years": [
+    1980,
+    2022
+  ],
+  "lead_horizons": [
+    5,
+    10
+  ],
+  "preperiod_training_end": 1999,
+  "preperiod_tau_fixed": 1.0,
+  "shares_unit": "percentage points 0-100",
+  "all_regressions": "country and year fixed effects; country-clustered SE; cubic log income controls",
+  "interpretation": "descriptive/predictive associations only; no causal interpretation"
+}

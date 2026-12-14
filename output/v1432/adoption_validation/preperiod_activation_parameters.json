@@ -1,0 +1,16 @@
+{
+  "train_start": 1965,
+  "train_end": 1999,
+  "N": 3997,
+  "countries": 162,
+  "tau_fixed": 1.0,
+  "theta_C": 0.16825051267491206,
+  "mu_C": 3.8628659945493395,
+  "gamma_C": 0.1180068786052291,
+  "se_theta_C": 0.4558232417785325,
+  "se_mu_C": 3.27816512004656,
+  "se_gamma_C": 0.16670279823400527,
+  "SSR": 338.0214864281389,
+  "success": true,
+  "optimizer_message": "`ftol` termination condition is satisfied."
+}

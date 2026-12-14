@@ -1,0 +1,24 @@
+TES candidate columns: ['bioenergy_electricity_per_capita_kwh', 'bioenergy_electricity_share_pct', 'bioenergy_electricity_twh', 'biofuels_energy_annual_change_pct', 'biofuels_energy_annual_change_twh', 'biofuels_energy_per_capita_kwh', 'biofuels_energy_share_pct', 'biofuels_energy_twh', 'coal_energy_annual_change_pct', 'coal_energy_annual_change_twh', 'coal_energy_per_capita_kwh', 'coal_energy_share_pct', 'coal_energy_twh', 'electricity_share_of_total_energy_pct', 'fossil_fuels_energy_annual_change_pct', 'fossil_fuels_energy_annual_change_twh', 'fossil_fuels_energy_per_capita_kwh', 'fossil_fuels_energy_share_pct', 'fossil_fuels_energy_twh', 'gas_energy_annual_change_pct', 'gas_energy_annual_change_twh', 'gas_energy_per_capita_kwh', 'gas_energy_share_pct', 'gas_energy_twh', 'hydro_energy_annual_change_pct', 'hydro_energy_annual_change_twh', 'hydro_energy_per_capita_kwh', 'hydro_energy_share_pct', 'hydro_energy_twh', 'low_carbon_energy_annual_change_pct', 'low_carbon_energy_annual_change_twh', 'low_carbon_energy_per_capita_kwh', 'low_carbon_energy_share_pct', 'low_carbon_energy_twh', 'nuclear_energy_annual_change_pct', 'nuclear_energy_annual_change_twh', 'nuclear_energy_per_capita_kwh', 'nuclear_energy_share_pct', 'nuclear_energy_twh', 'oil_energy_annual_change_pct', 'oil_energy_annual_change_twh', 'oil_energy_per_capita_kwh', 'oil_energy_share_pct', 'oil_energy_twh', 'other_renewables_excluding_bioenergy_electricity_per_capita_kwh', 'other_renewables_excluding_bioenergy_electricity_share_pct', 'other_renewables_excluding_bioenergy_electricity_twh', 'other_renewables_including_bioenergy_electricity_per_capita_kwh', 'other_renewables_including_bioenergy_electricity_share_pct', 'other_renewables_including_bioenergy_electricity_twh', 'other_renewables_including_bioenergy_energy_annual_change_pct', 'other_renewables_including_bioenergy_energy_annual_change_twh', 'other_renewables_including_bioenergy_energy_per_capita_kwh', 'other_renewables_including_bioenergy_energy_share_pct', 'other_renewables_including_bioenergy_energy_twh', 'renewables_energy_annual_change_pct', 'renewables_energy_annual_change_twh', 'renewables_energy_per_capita_kwh', 'renewables_energy_share_pct', 'renewables_energy_twh', 'solar_energy_annual_change_pct', 'solar_energy_annual_change_twh', 'solar_energy_per_capita_kwh', 'solar_energy_share_pct', 'solar_energy_twh', 'total_energy_annual_change_pct', 'total_energy_annual_change_twh', 'total_energy_per_capita_kwh', 'total_energy_per_gdp_kwh_per_dollar', 'total_energy_twh', 'wind_energy_annual_change_pct', 'wind_energy_annual_change_twh', 'wind_energy_per_capita_kwh', 'wind_energy_share_pct', 'wind_energy_twh']
+energy_definition outcome          design  coefficient       se            p    N  countries  start  end
+           legacy   ln_EI  pooled_year_FE     0.302512 0.034392 1.418687e-18 3760        164   2000 2022
+           legacy   ln_EI country_year_FE    -0.354573 0.090775 9.381180e-05 3760        164   2000 2022
+           legacy   ln_CI  pooled_year_FE    -0.067899 0.022462 2.504352e-03 3760        164   2000 2022
+           legacy   ln_CI country_year_FE    -0.016334 0.059597 7.840306e-01 3760        164   2000 2022
+     official_TES   ln_EI  pooled_year_FE     0.284446 0.035785 1.885738e-15 3760        164   2000 2022
+     official_TES   ln_EI country_year_FE    -0.400985 0.083952 1.784881e-06 3760        164   2000 2022
+     official_TES   ln_CI  pooled_year_FE    -0.049833 0.021437 2.009503e-02 3760        164   2000 2022
+     official_TES   ln_CI country_year_FE     0.030078 0.048718 5.369788e-01 3760        164   2000 2022
+{
+  "official_tes_column": "total_energy_twh",
+  "official_tes_units": "VERIFY TWh against official metadata",
+  "sample_n": 3760,
+  "countries": 164,
+  "start": 2000,
+  "end": 2022,
+  "tes_legacy_ratio_median": 0.9999880388973588,
+  "sha256": {
+    "owid_energy_official_TES.csv": "9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de",
+    "owid-co2-data.csv": "300fb68fe6b0d514ed7f5cf773df77d7e24a495438d84b76e2f39eba1584a0f7",
+    "owid-energy-data.csv": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76"
+  }
+}

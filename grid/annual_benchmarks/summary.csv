@@ -1,0 +1,78 @@
+design,source,period,requests,base,new,after,newly_viable_mw
+regional,BPA,2020,26,22,2,24,303.0
+regional,BPA,2021,26,25,1,26,300.0
+regional,BPA,2022,26,26,0,26,0
+regional,BPA,2023,26,0,23,23,6873.5
+regional,BPA,2024,26,0,0,0,0
+regional,BPA,five_year,26,23,2,25,200.0
+regional,BPA,without_2020,26,24,1,25,100.0
+regional,BPA,without_2021,26,22,2,24,303.0
+regional,BPA,without_2022,26,20,4,24,1403.0
+regional,BPA,without_2023,26,24,2,26,400.0
+regional,BPA,without_2024,26,24,2,26,400.0
+regional,DEC,2020,24,0,0,0,0
+regional,DEC,2021,24,0,13,13,904.48
+regional,DEC,2022,24,21,0,21,0
+regional,DEC,2023,24,0,9,9,671.6800000000001
+regional,DEC,2024,24,0,0,0,0
+regional,DEC,five_year,24,4,14,18,882.35
+regional,DEC,without_2020,24,9,9,18,475.55
+regional,DEC,without_2021,24,7,11,18,726.35
+regional,DEC,without_2022,24,0,6,6,382.63
+regional,DEC,without_2023,24,7,11,18,726.35
+regional,DEC,without_2024,24,9,9,18,475.55
+Duke local,DEC,2020,24,0,0,0,0
+Duke local,DEC,2021,24,0,8,8,495.38
+Duke local,DEC,2022,24,21,0,21,0
+Duke local,DEC,2023,24,0,15,15,1013.23
+Duke local,DEC,2024,24,0,6,6,489.18
+Duke local,DEC,five_year,24,7,11,18,726.35
+Duke local,DEC,without_2020,24,13,5,18,242.75
+Duke local,DEC,without_2021,24,9,9,18,475.55
+Duke local,DEC,without_2022,24,0,4,4,264.88
+Duke local,DEC,without_2023,24,8,10,18,651.85
+Duke local,DEC,without_2024,24,8,10,18,651.85
+regional,DEF,2020,99,0,12,12,878.2
+regional,DEF,2021,99,12,56,68,3673.6000000000004
+regional,DEF,2022,99,91,1,92,74.9
+regional,DEF,2023,99,0,63,63,4177.7
+regional,DEF,2024,99,0,28,28,1864.7
+regional,DEF,five_year,99,45,30,75,2024.1000000000001
+regional,DEF,without_2020,99,60,18,78,1305.3
+regional,DEF,without_2021,99,55,21,76,1455.1000000000001
+regional,DEF,without_2022,99,0,53,53,3583.7000000000003
+regional,DEF,without_2023,99,55,22,77,1515.1000000000001
+regional,DEF,without_2024,99,60,18,78,1305.3
+Duke local,DEF,2020,99,31,44,75,2980.6
+Duke local,DEF,2021,99,69,11,80,801.3
+Duke local,DEF,2022,99,91,1,92,74.9
+Duke local,DEF,2023,99,53,23,76,1560.0
+Duke local,DEF,2024,99,0,13,13,918.2
+Duke local,DEF,five_year,99,68,12,80,876.2
+Duke local,DEF,without_2020,99,73,10,83,658.1
+Duke local,DEF,without_2021,99,68,12,80,876.2
+Duke local,DEF,without_2022,99,30,45,75,3055.1
+Duke local,DEF,without_2023,99,69,13,82,921.6
+Duke local,DEF,without_2024,99,75,10,85,648.0
+regional,PAC,2020,207,55,73,128,1775.3953980000001
+regional,PAC,2021,207,136,31,167,488.066
+regional,PAC,2022,207,171,14,185,401.16
+regional,PAC,2023,207,0,67,67,3180.013998
+regional,PAC,2024,207,0,0,0,0
+regional,PAC,five_year,207,67,67,134,1492.7428
+regional,PAC,without_2020,207,75,60,135,959.0458
+regional,PAC,without_2021,207,54,74,128,1836.1453980000001
+regional,PAC,without_2022,207,34,77,111,2473.807398
+regional,PAC,without_2023,207,95,46,141,572.4458
+regional,PAC,without_2024,207,120,31,151,303.7958
+regional,PJM,2020,482,0,0,0,0
+regional,PJM,2021,482,352,74,426,6036.2
+regional,PJM,2022,482,460,5,465,337.0
+regional,PJM,2023,482,0,0,0,0
+regional,PJM,2024,482,0,0,0,0
+regional,PJM,five_year,482,0,379,379,25624.9
+regional,PJM,without_2020,482,132,260,392,19444.1
+regional,PJM,without_2021,482,0,340,340,23386.1
+regional,PJM,without_2022,482,0,0,0,0
+regional,PJM,without_2023,482,209,193,402,14431.1
+regional,PJM,without_2024,482,227,175,402,13042.3

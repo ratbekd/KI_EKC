@@ -1,0 +1,233 @@
+source,technology,source_status,linkage,queue_status,study_rows
+PAC,Solar,Withdrawn,conflicting_fields,,229
+PAC,Solar,Withdrawn,matched,withdrawn,188
+PJM,Solar,Active,matched,withdrawn,145
+PAC,Solar,Active,conflicting_fields,,143
+PAC,Storage,Withdrawn,matched,withdrawn,136
+PJM,Solar,Withdrawn,matched,withdrawn,121
+PJM,Solar,Active,matched,active,109
+DEP,Solar,Unknown,missing_or_grouped_id,,86
+PJM,Solar,Active,conflicting_fields,,85
+DEF,Solar,Withdrawn,matched,withdrawn,83
+PAC,Wind,Withdrawn,matched,withdrawn,81
+DEP,Solar,Withdrawn,conflicting_fields,,75
+PJM,Natural Gas,Complete,matched,operational,74
+PJM,Solar,Complete,conflicting_fields,,73
+PAC,Solar,Operational,matched,operational,62
+PJM,Solar,Complete,matched,operational,57
+PJM,Wind Onshore,Complete,matched,operational,56
+PJM,Solar Hybrid,Active,matched,withdrawn,56
+BPA,Solar Hybrid,Active,matched,active,51
+PJM,Storage,Active,matched,withdrawn,47
+DEP,Solar,Active,conflicting_fields,,46
+DEC,Solar,Unknown,missing_or_grouped_id,,36
+BPA,Solar,Active,conflicting_fields,,31
+DEP,Gas,Unknown,missing_or_grouped_id,,28
+DEC,Other,Unknown,missing_or_grouped_id,,27
+PAC,Wind,Operational,matched,operational,26
+BPA,Solar,Active,matched,active,25
+PJM,Storage,Active,matched,active,24
+BPA,Storage,Active,matched,active,24
+DEC,Solar,Withdrawn,matched,withdrawn,24
+PAC,Storage,Active,matched,withdrawn,22
+PJM,Solar Hybrid,Active,matched,active,21
+PJM,Solar Hybrid,Withdrawn,matched,withdrawn,20
+BPA,Wind,Active,matched,active,20
+BPA,Solar Hybrid,Active,matched,withdrawn,20
+PAC,Solar,Active,matched,withdrawn,20
+PJM,Storage,Withdrawn,matched,withdrawn,17
+PJM,Solar Hybrid,Complete,matched,withdrawn,17
+DEC,Gas,Unknown,missing_or_grouped_id,,17
+DEC,Solar,Withdrawn,ID_not_found,,17
+PAC,Hydro,Operational,matched,operational,17
+DEP,Other,Unknown,missing_or_grouped_id,,16
+PJM,Solar,Complete,matched,withdrawn,15
+DEF,Solar,Operational,matched,operational,15
+PAC,Solar,Active,matched,active,15
+PAC,Storage,Active,matched,active,15
+PJM,Solar,Active,matched,suspended,14
+BPA,Storage,Active,matched,withdrawn,14
+DEF,Solar,Withdrawn,conflicting_fields,,14
+PAC,Gas,Operational,matched,operational,14
+PAC,Hydro,Withdrawn,matched,withdrawn,14
+PJM,Wind Onshore,Withdrawn,matched,withdrawn,13
+BPA,Wind Hybrid,Active,matched,active,13
+PJM,Natural Gas,Withdrawn,matched,withdrawn,12
+DEC,Storage,Active,matched,active,12
+DEC,Solar,Active,matched,active,12
+PJM,Solar,Complete,matched,active,11
+PJM,Storage,Active,conflicting_fields,,11
+BPA,Wind Hybrid,Active,matched,withdrawn,11
+BPA,Solar,Active,matched,withdrawn,11
+PJM,Solar Hybrid,Active,conflicting_fields,,10
+BPA,Wind,Withdrawn,matched,withdrawn,10
+DEF,Solar,Suspended,conflicting_fields,,10
+PAC,Biogas,Withdrawn,matched,withdrawn,10
+PJM,Wind Onshore,Active,matched,active,9
+BPA,Solar,Withdrawn,matched,withdrawn,9
+BPA,Solar Hybrid,Active,conflicting_fields,,9
+DEF,Solar,Suspended,matched,withdrawn,9
+DEF,Solar,Active,conflicting_fields,,9
+DEP,Storage,Withdrawn,matched,withdrawn,9
+PAC,Wind,Active,matched,active,9
+PJM,Solar,Complete,matched,suspended,8
+BPA,Solar Hybrid,Withdrawn,matched,withdrawn,8
+DEC,Solar,Withdrawn,missing_or_grouped_id,,8
+DEC,Storage,Withdrawn,matched,withdrawn,8
+DEF,Gas,Withdrawn,matched,withdrawn,8
+DEF,Solar,Complete,matched,operational,8
+DEF,Solar,Suspended,matched,active,8
+PAC,Geothermal,Withdrawn,matched,withdrawn,8
+PAC,Gas,Withdrawn,matched,withdrawn,7
+PAC,Other,Withdrawn,matched,withdrawn,7
+PAC,Solar,Suspended,conflicting_fields,,7
+PJM,Biomass,Complete,matched,operational,6
+PJM,Storage,Complete,matched,operational,6
+PJM,Wind Offshore,Active,matched,withdrawn,6
+DEF,Solar,Complete,conflicting_fields,,6
+PAC,Biogas,Operational,matched,operational,6
+PAC,Wind,Active,matched,withdrawn,6
+PJM,Solar Hybrid,Complete,conflicting_fields,,5
+BPA,Solar,Withdrawn,conflicting_fields,,5
+PJM,Oil,Complete,matched,operational,4
+PJM,Hydro,Complete,matched,operational,4
+PJM,Natural Gas,Complete,matched,withdrawn,4
+PJM,Natural Gas,Active,matched,withdrawn,4
+PJM,Wind Onshore,Active,matched,withdrawn,4
+PJM,Solar,Active,ID_not_found,,4
+PJM,Storage,Complete,matched,withdrawn,4
+BPA,Wind Hybrid,Withdrawn,matched,withdrawn,4
+DEC,Gas,Withdrawn,ID_not_found,,4
+DEC,Gas,Withdrawn,matched,withdrawn,4
+DEC,Storage,Active,matched,withdrawn,4
+DEF,Solar,Active,matched,withdrawn,4
+DEF,Solar,Suspended,matched,suspended,4
+DEP,Offshore Wind,Unknown,missing_or_grouped_id,,4
+DEP,Solar,Complete,conflicting_fields,,4
+DEP,Storage,Unknown,missing_or_grouped_id,,4
+DEP,Solar,Active,ID_not_found,,4
+DEP,Storage,Active,matched,withdrawn,4
+DEP,Storage,Active,matched,active,4
+PAC,Wind,Operational,missing_or_grouped_id,,4
+PAC,Geothermal,Operational,matched,operational,4
+PAC,Solar,Operational,conflicting_fields,,4
+PAC,Wind,Active,matched,operational,4
+PAC,Storage,Active,matched,suspended,4
+PAC,Storage,Withdrawn,missing_or_grouped_id,,4
+PAC,Solar,Active,missing_or_grouped_id,,4
+PJM,Other,Complete,matched,operational,3
+PJM,Coal,Complete,matched,operational,3
+PJM,Solar,Complete,ID_not_found,,3
+PJM,Natural Gas,Complete,ID_not_found,,3
+PJM,Solar,Active,matched,operational,3
+PJM,Natural Gas,Complete,conflicting_fields,,3
+PJM,Wind Offshore,Withdrawn,matched,withdrawn,3
+PJM,Hydro,Complete,matched,withdrawn,3
+DEF,Biomass,Withdrawn,matched,withdrawn,3
+DEF,Storage,Complete,conflicting_fields,,3
+DEP,Wind,Unknown,missing_or_grouped_id,,3
+PAC,Biomass,Operational,matched,operational,3
+PAC,Biomass,Withdrawn,matched,withdrawn,3
+PAC,Storage,Operational,matched,operational,3
+PAC,Solar,Active,matched,operational,3
+PAC,Solar,Suspended,matched,withdrawn,3
+PAC,Solar,Active,matched,suspended,3
+PAC,Storage,Active,missing_or_grouped_id,,3
+PAC,Gas,Active,matched,withdrawn,3
+PJM,Wind Onshore,Complete,ID_not_found,,2
+PJM,Natural Gas,Active,matched,operational,2
+PJM,Storage,Active,matched,suspended,2
+PJM,Natural Gas,Active,matched,active,2
+PJM,Wind Onshore,Active,conflicting_fields,,2
+BPA,Solar Hybrid,Operational,matched,operational,2
+BPA,Gas,Active,matched,active,2
+BPA,Solar Hybrid,Active,matched,operational,2
+BPA,Solar Hybrid,Withdrawn,conflicting_fields,,2
+BPA,Offshore Wind,Withdrawn,matched,withdrawn,2
+BPA,Solar Hybrid,Active,missing_or_grouped_id,,2
+BPA,Wind Hybrid,Active,missing_or_grouped_id,,2
+BPA,Storage,Active,conflicting_fields,,2
+BPA,Other,Active,matched,withdrawn,2
+BPA,Wind,Active,conflicting_fields,,2
+BPA,Wind,Active,matched,withdrawn,2
+DEC,Solar,Complete,ID_not_found,,2
+DEC,Solar,Active,ID_not_found,,2
+DEC,Storage,Withdrawn,missing_or_grouped_id,,2
+DEF,Other,Withdrawn,matched,withdrawn,2
+DEF,Other,Complete,matched,operational,2
+DEF,Gas,Operational,matched,operational,2
+DEF,Gas,Complete,matched,active,2
+DEF,Solar,Active,matched,active,2
+DEF,Solar,Complete,matched,active,2
+DEP,Wind,Withdrawn,missing_or_grouped_id,,2
+DEP,Storage,Complete,matched,active,2
+DEP,Other,Active,matched,withdrawn,2
+PAC,Solar,Withdrawn,missing_or_grouped_id,,2
+PAC,Solar Hybrid,Active,matched,active,2
+PAC,Hydro,Active,matched,active,2
+PJM,Nuclear,Complete,matched,operational,1
+PJM,Wind Onshore,Complete,conflicting_fields,,1
+PJM,Wind Onshore,Complete,matched,withdrawn,1
+PJM,Wind Offshore,Complete,matched,withdrawn,1
+PJM,Solar Hybrid,Complete,matched,operational,1
+PJM,Nuclear,Complete,matched,active,1
+PJM,Wind Offshore,Complete,matched,suspended,1
+PJM,Hydro,Withdrawn,matched,withdrawn,1
+PJM,Natural Gas,Active,conflicting_fields,,1
+PJM,Hydro,Active,matched,active,1
+PJM,Wind Hybrid,Active,matched,withdrawn,1
+PJM,Hybrid,Withdrawn,matched,withdrawn,1
+PJM,Solar Hybrid,Active,matched,suspended,1
+PJM,Hybrid,Complete,matched,operational,1
+PJM,Storage,Complete,conflicting_fields,,1
+PJM,Storage,Active,ID_not_found,,1
+PJM,Solar,Withdrawn,conflicting_fields,,1
+BPA,Biomass,Operational,conflicting_fields,,1
+BPA,Wind Hybrid,Complete,missing_or_grouped_id,,1
+BPA,Storage,Withdrawn,matched,withdrawn,1
+BPA,Gas,Withdrawn,matched,withdrawn,1
+BPA,Other,Withdrawn,matched,withdrawn,1
+BPA,Solar,Active,missing_or_grouped_id,,1
+BPA,Gas Hybrid,Active,matched,withdrawn,1
+BPA,Gas Hybrid,Active,conflicting_fields,,1
+BPA,Gas Hybrid,Active,matched,active,1
+DEC,Hydro,Unknown,missing_or_grouped_id,,1
+DEC,Nuclear,Unknown,missing_or_grouped_id,,1
+DEC,Gas,Complete,ID_not_found,,1
+DEC,Gas,Suspended,ID_not_found,,1
+DEC,Biomass,Active,matched,active,1
+DEC,Storage,Active,missing_or_grouped_id,,1
+DEC,Hydro,Active,matched,active,1
+DEC,Solar,Active,missing_or_grouped_id,,1
+DEF,Gas,Complete,ID_not_found,,1
+DEF,Coal,Withdrawn,matched,withdrawn,1
+DEF,Gas,Complete,matched,operational,1
+DEF,Solar,Withdrawn,ID_not_found,,1
+DEF,Solar,Operational,conflicting_fields,,1
+DEF,Storage,Active,ID_not_found,,1
+DEF,Storage,Suspended,conflicting_fields,,1
+DEF,Solar,Active,matched,suspended,1
+DEP,Other,Complete,missing_or_grouped_id,,1
+DEP,Wind,Withdrawn,matched,withdrawn,1
+DEP,Gas,Complete,matched,operational,1
+DEP,Solar,Operational,conflicting_fields,,1
+DEP,Storage,Active,ID_not_found,,1
+DEP,Biomass,Withdrawn,matched,withdrawn,1
+DEP,Biogas,Active,matched,withdrawn,1
+PAC,Biomass,Operational,matched,withdrawn,1
+PAC,Wind,Operational,ID_not_found,,1
+PAC,Wind Hybrid,Operational,matched,operational,1
+PAC,Wind,Operational,matched,withdrawn,1
+PAC,Geothermal,Withdrawn,conflicting_fields,,1
+PAC,Solar Hybrid,Operational,missing_or_grouped_id,,1
+PAC,Other,Operational,matched,operational,1
+PAC,Solar,Operational,missing_or_grouped_id,,1
+PAC,Gas,Withdrawn,conflicting_fields,,1
+PAC,Wind,Suspended,conflicting_fields,,1
+PAC,Solar Hybrid,Suspended,matched,suspended,1
+PAC,Other,Suspended,matched,withdrawn,1
+PAC,Storage,Suspended,matched,active,1
+PAC,Solar Hybrid,Active,matched,suspended,1
+PAC,Wind,Suspended,matched,withdrawn,1
+PAC,Geothermal,Active,matched,suspended,1
+PAC,Nuclear,Active,matched,active,1

@@ -1,0 +1,106 @@
+Input: ../data/owid-co2-data.csv
+SHA256: 300fb68fe6b0d514ed7f5cf773df77d7e24a495438d84b76e2f39eba1584a0f7
+Prepared sample: 7,757 country-years, 164 countries, 1965-2022
+High-income sample by median income > $15,000: 2,306 rows, 43 countries
+All countries: country bootstrap (999 draws)
+  bootstrap 99/999; successful=99
+  bootstrap 198/999; successful=198
+  bootstrap 297/999; successful=297
+  bootstrap 396/999; successful=396
+  bootstrap 495/999; successful=495
+  bootstrap 594/999; successful=594
+  bootstrap 693/999; successful=693
+  bootstrap 792/999; successful=792
+  bootstrap 891/999; successful=891
+  bootstrap 990/999; successful=990
+
+[All countries] N=7,757; countries=164
+  theta_common                                1.734911
+  gbar0                                       95.092627
+  gamma_common                                0.025337
+  mean_income_growth                          0.022113
+  time_series_margin_common                   0.060209
+  cross_section_turning_income_k              129.393464
+  common_2022_threshold_k                     15.523867
+  year_fe_slope_ln_py_on_ln_y                 0.319727
+  cross_country_income_elasticity_emissions   1.319727
+  mean_within_elasticity_intensity           -0.233347
+  country_effect_income_slope_delta           0.589543
+  within_plus_delta                           0.356196
+  between_slope_ln_EI                         0.447369
+  between_slope_ln_CI                        -0.039109
+  bootstrap SE: within elasticity          0.057149
+  bootstrap SE: country-effect slope        0.066487  (95% percentile interval 0.481 to 0.735)
+  bootstrap SE: within + delta              0.043652
+  bootstrap SE: gap to cross-section       0.015819
+
+[All countries] fitting activity-specific joint system
+  activity optimiser: success=True; nfev=18; cost=637.854
+  activity-specific estimates:
+    theta_E                                   1.009700
+    theta_C                                   0.045456
+    gE0                                       11.912446
+    gC0                                       1.770162
+    gamma_E                                   0.004678
+    gamma_C                                   0.092369
+    gamma_E_minus_gamma_C                    -0.087691
+    theta_E_share                             0.956920
+    activity_specific_margin_D                0.010142
+    activity_specific_2022_threshold_k        19.336668
+High income: country bootstrap (999 draws)
+  bootstrap 99/999; successful=99
+  bootstrap 198/999; successful=198
+  bootstrap 297/999; successful=297
+  bootstrap 396/999; successful=396
+  bootstrap 495/999; successful=495
+  bootstrap 594/999; successful=594
+  bootstrap 693/999; successful=693
+  bootstrap 792/999; successful=792
+  bootstrap 891/999; successful=891
+  bootstrap 990/999; successful=990
+
+[High income] N=2,306; countries=43
+  theta_common                                1.807282
+  gbar0                                       92.764075
+  gamma_common                                0.022942
+  mean_income_growth                          0.025635
+  time_series_margin_common                   0.062157
+  cross_section_turning_income_k              114.909152
+  common_2022_threshold_k                     18.361209
+  year_fe_slope_ln_py_on_ln_y                -0.192935
+  cross_country_income_elasticity_emissions   0.807065
+  mean_within_elasticity_intensity           -0.470506
+  country_effect_income_slope_delta           0.448222
+  within_plus_delta                          -0.022285
+  between_slope_ln_EI                         0.183682
+  between_slope_ln_CI                        -0.134222
+  bootstrap SE: within elasticity          0.106421
+  bootstrap SE: country-effect slope        0.331650  (95% percentile interval -0.237 to 1.029)
+  bootstrap SE: within + delta              0.285447
+  bootstrap SE: gap to cross-section       0.151748
+
+[High income] fitting activity-specific joint system
+  activity optimiser: success=True; nfev=24; cost=157.578
+  activity-specific estimates:
+    theta_E                                   1.408356
+    theta_C                                   0.085925
+    gE0                                       21.190452
+    gC0                                       1.975679
+    gamma_E                                   0.000979
+    gamma_C                                   0.080339
+    gamma_E_minus_gamma_C                    -0.079359
+    theta_E_share                             0.942497
+    activity_specific_margin_D                0.020953
+    activity_specific_2022_threshold_k        19.432751
+
+Table 8: trends in CO2 per person, 2010-2022, by mean income
+   group  countries  falling_pct  mean_trend_pct
+ Below 5         47        17.02            3.24
+    5-10         25        36.00            1.41
+ 10-15.5         27        44.44            0.48
+ 15.5-25         26        65.38           -0.52
+   25-40         20        95.00           -2.48
+Above 40         19        89.47           -2.13
+  {"threshold_k": 15.5, "countries_above": 65, "falling_pct_above": 81.53846153846153, "countries_below": 99, "falling_pct_below": 29.292929292929294}
+
+Wrote ../output/ekc_estimation_results/estimates_summary.csv and run_metadata.json

@@ -1,0 +1,484 @@
+project_id,study_date,study_type,queue_status,study_selected,archive_studies,earliest_archive_month,latest_archive_month,same_month_compatible_archive_stages,same_month_compatible_archive_versions
+U3-032,2009-04-01 00:00:00,System Impact,withdrawn,1,1,2009-04,2009-04,FeaImp,1
+V2-046,2010-12-01 00:00:00,System Impact,operational,1,2,2010-02,2010-12,Imp,3
+U4-036,2010-01-29 00:00:00,Interconnection Service Agreement,operational,1,2,2009-05,2009-10,,
+W4-073,2011-10-01 00:00:00,System Impact,operational,1,2,2011-04,2011-10,Imp,1
+W2-016,2011-03-01 00:00:00,System Impact,operational,1,2,2010-10,2011-03,Imp,1
+W1-116,2011-05-25 00:00:00,Interconnection Service Agreement,operational,1,2,2010-07,2011-04,,
+W3-044,2012-04-01 00:00:00,Facilities,operational,1,3,2011-01,2012-04,Fac,1
+W4-102,2012-02-14 00:00:00,Interconnection Service Agreement,operational,1,2,2011-04,2012-01,,
+X3-008,2014-08-01 00:00:00,Facilities,operational,1,3,2011-12,2014-08,Fac,1
+W1-045,2014-12-23 00:00:00,Interconnection Service Agreement,operational,1,2,2010-07,2014-10,,
+Z2-027,2014-10-10 00:00:00,Interconnection Service Agreement,operational,1,1,2014-09,2014-09,,
+Y3-087,2014-06-11 00:00:00,Interconnection Service Agreement,operational,1,2,2013-08,2014-04,,
+AA1-109,2015-12-03 00:00:00,Interconnection Service Agreement,operational,1,2,2015-02,2015-11,,
+Z2-012,2015-06-10 00:00:00,Interconnection Service Agreement,operational,1,2,2014-04,2015-03,,
+AA1-067,2015-11-24 00:00:00,Interconnection Service Agreement,operational,1,2,2015-02,2015-10,,
+Z2-102,2015-04-01 00:00:00,System Impact,operational,1,2,2014-08,2015-04,Imp,R
+AB2-025,2016-09-01 00:00:00,Feasibility,operational,1,1,2016-09,2016-09,Fea,1
+AB2-045,2016-09-01 00:00:00,Feasibility,operational,1,1,2016-09,2016-09,Fea,1
+W1-127,2016-11-14 00:00:00,Interconnection Service Agreement,operational,1,2,2010-07,2010-12,,
+AC1-087,2016-08-06 00:00:00,System Impact,operational,0,2,2017-02,2017-10,,
+AD1-025,2017-12-22 00:00:00,Interim Interconnection Service Agreement,active,1,3,2018-02,2022-06,,
+AA2-088,2017-02-22 00:00:00,Interconnection Service Agreement,operational,1,3,2015-08,2017-01,,
+AC1-207,2017-05-22 00:00:00,Interconnection Service Agreement,operational,1,1,2017-03,2017-03,,
+AB2-170,2017-08-30 00:00:00,System Impact,operational,1,3,2016-08,2020-04,,
+AC2-083,2017-09-01 00:00:00,Feasibility,withdrawn,1,1,2017-09,2017-09,Fea,1
+AC2-035,2018-06-01 00:00:00,System Impact,withdrawn,1,2,2017-07,2018-06,Imp,1
+AB1-127,2018-09-24 00:00:00,Interconnection Service Agreement,operational,1,1,2016-08,2016-08,,
+AC1-162,2018-06-01 00:00:00,System Impact,withdrawn,1,2,2017-05,2018-06,Imp,R
+AC1-167,2018-05-01 00:00:00,System Impact,active,1,3,2017-04,2022-03,Imp,1
+AC2-102,2018-06-01 00:00:00,System Impact,withdrawn,1,2,2017-09,2018-06,Imp,R
+AB2-083,2018-01-01 00:00:00,System Impact,withdrawn,1,2,2016-08,2018-01,Imp,1
+AA1-065,2018-12-12 00:00:00,Interconnection Service Agreement,operational,1,2,2015-03,2015-10,,
+AB2-186,2018-11-01 00:00:00,System Impact,withdrawn,1,2,2016-10,2018-11,Imp,1
+AB1-128,2018-10-01 00:00:00,Interconnection Service Agreement,operational,1,1,2016-08,2016-08,,
+AC2-107,2018-06-01 00:00:00,System Impact,withdrawn,1,2,2017-10,2018-06,Imp,R
+AC2-101,2018-12-01 00:00:00,Facilities,withdrawn,1,3,2017-07,2018-12,Fac,1
+AD1-078,2018-12-01 00:00:00,System Impact,withdrawn,1,2,2018-03,2018-12,Imp,1
+AC1-209,2018-04-01 00:00:00,System Impact,withdrawn,1,2,2017-07,2018-04,Imp,2
+AA1-063A,2018-12-14 00:00:00,Interconnection Service Agreement,operational,1,0,,,,
+AB2-059,2018-10-03 00:00:00,Interconnection Service Agreement,operational,1,3,2016-08,2018-07,,
+AB2-134,2018-09-10 00:00:00,Interconnection Service Agreement,operational,1,3,2016-09,2018-08,,
+AB2-089,2018-02-12 00:00:00,Interim Interconnection Service Agreement,withdrawn,1,3,2016-09,2019-05,,
+AB2-188,2018-12-01 00:00:00,System Impact,withdrawn,1,2,2016-09,2018-12,Imp,1
+AB2-043,2018-05-23 00:00:00,Interconnection Service Agreement,operational,1,3,2016-08,2018-03,,
+AC2-068,2018-06-14 12:00:00,System Impact,active,1,3,2017-07,2019-02,,
+AC2-048,2018-08-01 00:00:00,System Impact,withdrawn,1,3,2017-07,2022-12,Imp,1
+AB2-072,2018-11-01 00:00:00,System Impact,withdrawn,1,2,2016-08,2018-11,Imp,1
+AA2-178,2018-02-02 00:00:00,Interconnection Service Agreement,operational,1,3,2015-09,2017-11,,
+AD1-060,2018-07-03 00:00:00,Interconnection Service Agreement,operational,1,1,2018-04,2018-04,,
+AE2-229,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AE2-268,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AE2-165,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AE2-097,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AE2-100,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AD2-042,2019-01-01 00:00:00,System Impact,operational,1,2,2018-08,2019-01,Imp,1
+AC1-054,2019-08-27 00:00:00,Interconnection Service Agreement,operational,1,3,2017-05,2019-04,,
+AE2-081,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AE2-056,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AC1-105,2019-10-14 00:00:00,Interconnection Service Agreement,operational,1,3,2017-03,2019-06,,
+AE2-304,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AC1-145,2019-09-05 00:00:00,Interconnection Service Agreement,operational,1,3,2017-03,2019-06,,
+AC2-067,2019-06-04 00:00:00,Interconnection Service Agreement,active,1,3,2017-07,2019-02,,
+AE2-164,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AE2-055,2019-11-01 00:00:00,System Impact,withdrawn,1,1,2019-11,2019-11,FeaImp,1
+AD1-018,2019-04-01 00:00:00,System Impact,withdrawn,1,2,2017-09,2019-04,Imp,R
+AE2-070,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AE2-116,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AE2-057,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AE2-163,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AE2-225,2019-07-01 00:00:00,System Impact,withdrawn,1,1,2019-07,2019-07,FeaImp,1
+AC1-080,2019-10-10 00:00:00,Interconnection Service Agreement,operational,1,3,2017-02,2019-08,,
+AD2-070,2019-12-09 00:00:00,Interconnection Service Agreement,operational,1,2,2018-07,2019-05,,
+AB2-158,2019-11-21 00:00:00,Interconnection Service Agreement,operational,1,3,2016-09,2018-07,,
+AC1-151,2019-08-01 00:00:00,Facilities,withdrawn,1,3,2017-02,2019-08,Fac,2
+AB2-100,2019-01-29 00:00:00,Interconnection Service Agreement,operational,1,3,2016-09,2018-11,,
+AB2-060,2019-04-11 00:00:00,Interconnection Service Agreement,operational,1,3,2016-08,2017-07,,
+AE2-108,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AF1-333,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,1
+AF1-321,2020-08-01 00:00:00,System Impact,suspended,1,3,2020-01,2023-04,,
+AF1-254,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,1
+AF1-334,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-336,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-337,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,2
+AE2-080,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AF1-225,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-338,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,2
+AF1-094,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2023-02,,
+AF1-155,2020-01-01 00:00:00,System Impact,withdrawn,1,1,2020-01,2020-01,FeaImp,1
+AF1-153,2020-08-01 00:00:00,System Impact,suspended,1,2,2020-01,2023-05,,
+AF1-096,2020-08-01 00:00:00,System Impact,withdrawn,1,3,2020-01,2022-12,Imp,1
+AF1-152,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-064,2020-08-01 00:00:00,System Impact,active,1,3,2020-01,2023-06,,
+AE2-298,2020-02-01 00:00:00,System Impact,active,1,2,2019-11,2024-04,,
+AE2-047,2020-02-01 00:00:00,System Impact,active,1,3,2019-10,2023-05,,
+AE2-191,2020-02-01 00:00:00,System Impact,withdrawn,1,3,2019-07,2021-12,Imp,1
+AF1-297,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-267,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-323,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AE2-209,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AF1-319,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-315,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-271,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-115,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AE2-335,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AE2-215,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AE2-322,2020-02-01 00:00:00,System Impact,active,1,3,2019-10,2023-06,,
+AF1-122,2020-08-01 00:00:00,System Impact,suspended,1,3,2020-01,2023-01,,
+AE2-192,2020-02-01 00:00:00,System Impact,withdrawn,1,3,2019-07,2021-11,Imp,1
+AF1-307,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AE2-236,2020-02-01 00:00:00,System Impact,suspended,1,3,2019-07,2023-06,,
+AE2-252,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AF1-157,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-063,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-309,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AE2-091,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-05,2020-02,Imp,1
+AE2-234,2020-02-01 00:00:00,System Impact,active,1,2,2019-07,2020-02,Imp,1
+AE2-277,2020-02-01 00:00:00,System Impact,withdrawn,1,3,2019-07,2022-01,Imp,1
+AF1-313,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AE2-339,2020-02-01 00:00:00,System Impact,active,1,2,2019-07,2024-04,,
+AF1-294,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,1
+AE2-231,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AE2-302,2020-02-01 00:00:00,System Impact,withdrawn,1,3,2019-10,2023-05,,
+AF1-068,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-149,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-041,2020-04-01 00:00:00,System Impact,operational,1,1,2020-04,2020-04,FeaImp,1
+AC2-112,2020-09-10 00:00:00,Interconnection Service Agreement,withdrawn,1,3,2017-10,2020-07,,
+AC2-165,2020-12-07 00:00:00,Interconnection Service Agreement,suspended,1,3,2017-09,2020-09,,
+AB1-081,2020-07-10 00:00:00,Interconnection Service Agreement,operational,1,3,2016-03,2018-03,,
+AE2-090,2020-05-01 00:00:00,System Impact,withdrawn,1,2,2019-12,2020-05,Imp,1
+AF1-164,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2024-05,,
+AF1-236,2020-09-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-09,Imp,1
+AB2-169,2020-03-04 00:00:00,Interconnection Service Agreement,operational,1,3,2016-10,2018-08,,
+AC1-216,2020-03-18 00:00:00,Interconnection Service Agreement,operational,1,3,2017-05,2020-01,,
+AF1-132,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-300,2020-08-01 00:00:00,System Impact,operational,1,1,2020-01,2020-01,,
+AF1-299,2020-08-01 00:00:00,System Impact,operational,1,1,2020-01,2020-01,,
+AF1-032,2020-01-01 00:00:00,System Impact,operational,1,1,2020-01,2020-01,FeaImp,1
+AF1-165,2020-01-01 00:00:00,System Impact,withdrawn,1,1,2020-01,2020-01,FeaImp,1
+AF1-210,2020-01-01 00:00:00,System Impact,withdrawn,1,1,2020-01,2020-01,FeaImp,1
+AF1-209,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-166,2020-01-01 00:00:00,System Impact,withdrawn,1,1,2020-01,2020-01,FeaImp,1
+AE2-248,2020-02-01 00:00:00,System Impact,suspended,1,2,2019-07,2023-05,,
+AF1-271A,2020-08-01 00:00:00,System Impact,suspended,1,3,2020-01,2022-11,Imp,1
+AE2-204,2020-02-01 00:00:00,System Impact,withdrawn,1,3,2019-06,2023-07,Imp,1
+AE2-195,2020-02-01 00:00:00,System Impact,withdrawn,1,3,2019-07,2023-06,,
+AF1-214,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-171,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-292,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,1
+AF1-286,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2022-11,,
+AF2-093,2020-07-01 00:00:00,System Impact,withdrawn,1,0,,,,
+AF2-101,2020-07-01 00:00:00,System Impact,withdrawn,1,1,2020-07,2020-07,FeaImp,1
+AF2-100,2020-07-01 00:00:00,System Impact,withdrawn,1,1,2020-07,2020-07,FeaImp,1
+AF2-099,2020-07-01 00:00:00,System Impact,withdrawn,1,1,2020-07,2020-07,FeaImp,1
+AF2-161,2020-07-01 00:00:00,System Impact,withdrawn,1,1,2020-07,2020-07,FeaImp,1
+AF2-151,2020-07-01 00:00:00,System Impact,withdrawn,1,1,2020-07,2020-07,FeaImp,1
+AF2-230,2020-07-01 00:00:00,System Impact,withdrawn,1,0,,,,
+AF1-061,2020-01-01 00:00:00,System Impact,withdrawn,1,1,2020-01,2020-01,FeaImp,1
+AF2-131,2020-07-01 00:00:00,System Impact,withdrawn,1,1,2020-07,2020-07,FeaImp,1
+AF2-215,2020-07-01 00:00:00,System Impact,withdrawn,1,1,2020-07,2020-07,FeaImp,1
+AE2-109,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AE2-082,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AF2-192,2020-07-01 00:00:00,System Impact,suspended,1,2,2020-07,2023-06,FeaImp,1
+AF1-137,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AE2-151,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AF2-231,2020-07-01 00:00:00,System Impact,withdrawn,1,1,2020-07,2020-07,FeaImp,1
+AE2-037,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AF1-311,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-012,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AE2-220,2020-02-01 00:00:00,System Impact,active,1,2,2019-07,2020-02,Imp,1
+AF1-133,2020-09-01 00:00:00,WMPA,withdrawn,1,1,2020-01,2020-01,,
+AC1-122,2020-02-13 00:00:00,Interconnection Service Agreement,operational,1,3,2017-03,2019-10,,
+AF1-335,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AE2-140,2020-05-01 00:00:00,System Impact,suspended,1,3,2019-11,2023-01,Imp,1
+AB2-174,2020-01-09 00:00:00,Interconnection Service Agreement,operational,1,3,2016-09,2018-11,,
+AF1-143,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2024-03,,
+AB2-131,2020-07-01 00:00:00,Facilities,withdrawn,1,3,2016-08,2020-07,Fac,1
+AF1-031,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AE2-219,2020-06-01 00:00:00,System Impact,suspended,1,3,2019-12,2023-02,,
+AF1-282,2020-11-01 00:00:00,System Impact,active,1,2,2020-01,2020-11,Imp,1
+AF1-221,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-206,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2024-03,,
+AE2-107,2020-03-01 00:00:00,System Impact,withdrawn,1,2,2019-10,2022-03,,
+AE2-157,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-09,2020-02,Imp,1
+AF1-283,2020-11-01 00:00:00,System Impact,active,1,2,2020-01,2020-11,Imp,1
+AF1-268,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,1
+AF1-229,2020-08-01 00:00:00,System Impact,active,1,3,2020-01,2024-03,,
+AE2-205,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AF1-005,2020-08-01 00:00:00,System Impact,suspended,1,3,2020-02,2021-07,Imp,1
+AE2-317,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AC1-042,2020-04-20 00:00:00,Interconnection Service Agreement,operational,1,3,2017-02,2020-02,,
+AF1-156,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-322,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,1
+AF1-144,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-116,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AC1-164,2020-02-24 00:00:00,Interconnection Service Agreement,active,1,3,2017-05,2019-12,,
+AF1-030,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,1
+AE2-129,2020-12-01 00:00:00,System Impact,operational,1,2,2019-07,2020-02,,
+AF1-049,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,1
+AF1-076,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AC2-078,2020-10-20 00:00:00,Interconnection Service Agreement,withdrawn,1,3,2017-10,2020-08,,
+AF1-084,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2024-04,,
+AE2-323,2020-02-01 00:00:00,System Impact,active,1,3,2019-07,2023-06,,
+AE2-196,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AC1-143,2020-09-17 00:00:00,Interconnection Service Agreement,withdrawn,1,3,2017-03,2020-07,,
+AE2-089,2020-02-01 00:00:00,System Impact,active,1,3,2019-10,2023-05,,
+AE2-045,2020-02-01 00:00:00,System Impact,active,1,2,2019-07,2020-02,Imp,1
+AE2-321,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AE2-031,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AE2-313,2020-02-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,Imp,1
+AF1-280,2020-08-01 00:00:00,System Impact,active,1,2,2020-01,2020-08,Imp,1
+AF1-273,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-127,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-228,2020-08-01 00:00:00,System Impact,active,1,3,2020-02,2024-03,,
+AF1-098,2020-08-01 00:00:00,System Impact,active,1,3,2020-01,2023-04,Imp,3
+AF1-246,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-085,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2020-08,Imp,1
+AF1-170,2020-08-01 00:00:00,System Impact,withdrawn,1,2,2020-01,2024-03,,
+AE2-305,2020-02-01 00:00:00,System Impact,active,1,2,2019-07,2020-02,Imp,1
+AF2-240,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-068,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-248,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-242,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-007,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AG1-246,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-387,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AC2-187,2021-01-06 00:00:00,Interconnection Service Agreement,active,1,3,2017-07,2020-09,,
+AF2-225,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-345,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AB2-085,2021-11-01 00:00:00,Interconnection Service Agreement,withdrawn,1,3,2016-08,2021-07,,
+AG1-498,2021-01-01 00:00:00,System Impact,withdrawn,1,1,2021-01,2021-01,FeaImp,1
+AG1-033,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-349,2021-02-02 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-398,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-175,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2022-12,,
+AF2-364,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF1-223,2021-04-01 00:00:00,System Impact,active,1,2,2020-01,2023-03,,
+AG1-335,2021-01-01 00:00:00,System Impact,withdrawn,1,1,2021-01,2021-01,FeaImp,1
+AF2-224,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-253,2021-01-01 00:00:00,System Impact,suspended,1,1,2021-01,2021-01,FeaImp,1
+AF2-171,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-338,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-027,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-141,2021-01-01 00:00:00,System Impact,withdrawn,1,1,2021-01,2021-01,FeaImp,1
+AG1-362,2021-02-01 00:00:00,System Impact,suspended,1,1,2021-01,2021-01,,
+AF2-041,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-260,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-359,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-205,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-314,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-358,2021-05-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-05,Imp,2
+AF2-014,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-380,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2024-02,,
+AF2-243,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2024-03,,
+AG1-232,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AG1-223,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2024-04,,
+AG1-191,2021-08-01 00:00:00,System Impact,active,1,3,2021-01,2023-06,,
+AG1-467,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-453,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-095,2021-11-01 00:00:00,System Impact,withdrawn,1,1,2021-01,2021-01,,
+AG1-158,2021-04-01 00:00:00,System Impact,withdrawn,1,1,2021-04,2021-04,FeaImp,2
+AF2-047,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AE2-249,2021-02-23 00:00:00,Interconnection Service Agreement,withdrawn,1,2,2019-07,2020-02,,
+AG1-061,2021-10-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-10,Imp,1
+AG1-466,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-499,2021-08-01 00:00:00,System Impact,active,1,0,,,,
+AG1-296,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AC1-083,2021-01-18 00:00:00,Interconnection Service Agreement,operational,1,3,2017-02,2021-01,,
+AG1-203,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-202,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-254,2021-02-01 00:00:00,System Impact,suspended,1,2,2020-07,2022-12,,
+AF2-112,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-002,2021-02-01 00:00:00,System Impact,suspended,1,3,2020-07,2023-04,,
+AF2-174,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-198,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AG1-041,2021-08-01 00:00:00,System Impact,withdrawn,1,3,2021-01,2023-06,,
+AF2-092,2021-02-01 00:00:00,System Impact,withdrawn,1,3,2020-07,2023-04,,
+AG1-190,2021-01-01 00:00:00,System Impact,withdrawn,1,1,2021-01,2021-01,FeaImp,1
+AF2-148,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-532,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AF2-039,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2022-11,,
+AF2-222,2021-08-01 00:00:00,System Impact,active,1,2,2020-07,2021-08,Imp,2
+AG1-468,2021-01-01 00:00:00,System Impact,withdrawn,1,1,2021-01,2021-01,FeaImp,1
+AF2-385,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-079,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-299,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-527,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-424,2021-10-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-10,Imp,1
+AF2-137,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-189,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-042,2021-07-01 00:00:00,System Impact,active,1,2,2020-07,2021-07,Imp,1
+AF2-142,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-410,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AB2-026,2021-02-01 00:00:00,WMPA,operational,1,1,2016-09,2016-09,,
+AF2-335,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AB2-029,2021-02-01 00:00:00,WMPA,operational,1,1,2016-10,2016-10,,
+AF2-311,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-265,2021-05-07 00:00:00,Interconnection Service Agreement,withdrawn,1,1,2020-07,2020-07,,
+AG1-239,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-182,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-421,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-562,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-125,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AG1-126,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AF2-210,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-349,2021-08-01 00:00:00,System Impact,active,1,2,2021-02,2021-08,Imp,1
+AG1-218,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-212,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-188,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-124,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-143,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-263,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-133,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-315,2021-01-01 00:00:00,System Impact,withdrawn,1,1,2021-01,2021-01,FeaImp,1
+AF2-199,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-142,2021-01-01 00:00:00,System Impact,withdrawn,1,1,2021-01,2021-01,FeaImp,1
+AD1-083,2021-08-12 00:00:00,Interconnection Service Agreement,withdrawn,1,3,2018-01,2021-06,,
+AC1-194,2021-10-01 00:00:00,Interim Interconnection Service Agreement,active,1,3,2017-05,2022-07,,
+AE2-226,2021-02-01 00:00:00,System Impact,active,1,3,2019-07,2022-09,Imp,2
+AF2-132,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AD1-140,2021-09-17 00:00:00,Interconnection Service Agreement,active,1,3,2018-04,2021-07,,
+AF2-105,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2024-04,,
+AG1-300,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-200,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-037,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AE2-290,2021-11-15 00:00:00,Interconnection Service Agreement,suspended,1,3,2019-10,2021-09,,
+AF2-133,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-247,2021-05-07 00:00:00,Interconnection Service Agreement,operational,1,1,2020-12,2020-12,,
+AE2-217,2021-05-01 00:00:00,System Impact,active,1,3,2019-07,2022-01,Imp,2
+AF2-356,2021-02-01 00:00:00,System Impact,active,1,3,2020-07,2022-12,,
+AG1-528,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-375,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-063,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-106,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-059,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-079,2021-01-01 00:00:00,System Impact,withdrawn,1,1,2021-01,2021-01,FeaImp,1
+AF2-350,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-291,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-054,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AF2-067,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-371,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AE2-342,2021-07-01 00:00:00,Facilities,suspended,1,3,2019-07,2021-07,Fac,R
+AG1-303,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-363,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-123,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2023-01,,
+AG1-369,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AF2-298,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-068,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-316,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-034,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AB1-176,2021-02-01 00:00:00,Facilities,active,1,3,2016-02,2021-02,Fac,2
+AF2-357,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-259,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-131,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-067,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-461,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-283,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-146,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AE2-221,2021-07-01 00:00:00,Facilities,active,1,3,2019-07,2021-07,Fac,1
+AE2-218,2021-07-01 00:00:00,Facilities,withdrawn,1,3,2019-07,2021-07,Fac,1
+AG1-162,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AE2-278,2021-07-01 00:00:00,Facilities,withdrawn,1,3,2019-07,2021-07,Fac,1
+AG1-327,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-405,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-043,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-010,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-328,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-382,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-156,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AG1-135,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AF2-176,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-023,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-120,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-504,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-420,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-147,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-309,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-117,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-228,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-082,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-352,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-183,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-439,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-076,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-051,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-418,2021-10-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-10,Imp,1
+AG1-417,2021-10-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-10,Imp,1
+AG1-415,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AG1-091,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-440,2021-03-01 00:00:00,System Impact,active,1,2,2020-07,2021-03,Imp,1
+AF2-365,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-331,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-107,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-056,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-066,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AF2-297,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-164,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AE2-297,2021-03-29 00:00:00,Interim Interconnection Service Agreement,operational,1,3,2019-12,2021-12,,
+AF2-149,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-119,2021-02-01 00:00:00,System Impact,withdrawn,1,3,2020-07,2024-03,,
+AF2-081,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-066,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AD1-061,2021-06-02 00:00:00,Interconnection Service Agreement,operational,1,3,2017-12,2021-05,,
+AF2-318,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-341,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-519,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-241,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-239,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-203,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-146,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-346,2021-01-01 00:00:00,System Impact,withdrawn,1,1,2021-01,2021-01,FeaImp,1
+AG1-377,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AG1-378,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AG1-382,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-393,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-551,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-388,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AE2-131,2021-08-20 00:00:00,Interconnection Service Agreement,active,1,2,2019-07,2020-02,,
+AF2-191,2021-02-02 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-150,2021-02-01 00:00:00,System Impact,active,1,3,2020-07,2023-03,,
+AG1-047,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AF2-006,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AG1-282,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-308,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-138,2021-05-11 00:00:00,Interim Interconnection Service Agreement,operational,1,3,2020-07,2022-08,,
+AF2-444,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-090,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-086,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AE2-030,2021-08-01 00:00:00,System Impact,withdrawn,1,3,2019-07,2022-03,Imp,2
+AG1-495,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AF2-313,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2023-03,,
+AF2-018,2021-07-01 00:00:00,System Impact,active,1,2,2020-07,2021-07,Imp,1
+AG1-368,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AG1-001,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-238,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2024-03,,
+AF2-001,2021-02-01 00:00:00,System Impact,suspended,1,3,2020-07,2023-04,,
+AG1-164,2021-08-01 00:00:00,System Impact,active,1,2,2021-01,2021-08,Imp,1
+AG1-280,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-100,2021-08-01 00:00:00,System Impact,active,1,3,2021-01,2024-05,,
+AF2-294,2021-02-01 00:00:00,System Impact,suspended,1,2,2020-07,2021-02,Imp,1
+AF2-438,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-434,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-433,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-425,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-129,2021-02-01 00:00:00,System Impact,withdrawn,1,3,2020-07,2023-04,,
+AF2-424,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-418,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,Imp,1
+AF2-417,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AG1-166,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF1-141,2021-12-07 00:00:00,Interconnection Service Agreement,withdrawn,1,2,2020-01,2020-08,,
+AF2-295,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2024-02,,
+AG1-231,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-134,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AG1-227,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AF2-229,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2024-03,,
+AF2-296,2021-02-01 00:00:00,System Impact,active,1,2,2020-07,2021-02,Imp,1
+AF2-336,2021-02-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2024-04,,
+AG1-228,2021-08-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2021-08,Imp,1
+AE2-194,2022-05-01 00:00:00,System Impact,suspended,1,3,2019-07,2023-05,,
+AF2-186,2022-06-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-08,,
+AE2-316,2022-05-01 00:00:00,System Impact,active,1,3,2019-07,2023-03,,
+AF1-075,2022-06-01 00:00:00,System Impact,withdrawn,1,3,2020-01,2022-08,,
+AE2-190,2022-03-01 00:00:00,System Impact,withdrawn,1,3,2019-07,2022-10,Imp,2
+AE2-292,2022-01-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2022-01,Imp,2
+AE2-212,2022-05-01 00:00:00,System Impact,active,1,2,2019-07,2022-04,,
+AE2-118,2022-04-01 00:00:00,System Impact,suspended,1,3,2019-07,2022-05,,
+AE2-259,2022-05-01 00:00:00,System Impact,active,1,3,2019-07,2024-06,,
+AF2-083,2022-02-01 00:00:00,System Impact,active,1,2,2020-07,2022-02,Imp,1
+AE2-264,2022-06-01 00:00:00,System Impact,withdrawn,1,3,2019-07,2023-04,,
+AE2-291,2022-01-01 00:00:00,System Impact,active,1,2,2019-07,2022-01,Imp,2
+AE2-193,2022-03-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2022-03,Imp,R
+AE2-250,2022-06-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2020-02,,
+AE2-093,2022-01-01 00:00:00,System Impact,withdrawn,1,3,2019-06,2022-08,Imp,1
+AE2-319,2022-05-01 00:00:00,Interconnection Service Agreement,withdrawn,1,3,2019-07,2022-01,,
+AE2-181,2022-06-01 00:00:00,System Impact,operational,1,3,2019-07,2023-03,,
+AC1-189,2022-02-01 00:00:00,Interconnection Service Agreement,active,1,3,2017-05,2021-12,,
+AB2-015,2022-03-31 00:00:00,Interconnection Service Agreement,withdrawn,1,3,2016-08,2018-12,,
+AE2-345,2022-03-01 00:00:00,System Impact,suspended,1,3,2019-07,2023-06,Imp,R
+AE2-147,2022-03-01 00:00:00,System Impact,withdrawn,1,2,2019-07,2019-07,,
+AC1-043,2022-05-06 00:00:00,Interconnection Service Agreement,active,1,3,2017-02,2019-11,,
+AC1-174,2022-01-07 00:00:00,Interconnection Service Agreement,operational,1,3,2017-04,2020-12,,
+AG1-419,2022-02-01 00:00:00,System Impact,withdrawn,1,2,2021-01,2022-02,Imp,1
+AC1-191,2022-02-01 00:00:00,Facilities,active,1,3,2017-05,2021-08,,
+AF2-211,2022-06-01 00:00:00,System Impact,withdrawn,1,2,2020-07,2021-02,,

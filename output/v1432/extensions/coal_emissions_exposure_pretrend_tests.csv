@@ -1,0 +1,4 @@
+outcome,pretrend_joint_chi2,df,p_value,exposure_definition
+lnCI,15.88383862154251,4,0.003179062119637699,1985-1989 mean coal CO2 / total territorial CO2; standardized
+lnEI,7.831302885052925,4,0.0979569526002001,1985-1989 mean coal CO2 / total territorial CO2; standardized
+lnPy,1.70049867727672,4,0.7906270367149182,1985-1989 mean coal CO2 / total territorial CO2; standardized

@@ -1,0 +1,58 @@
+Input SHA256: 300fb68fe6b0d514ed7f5cf773df77d7e24a495438d84b76e2f39eba1584a0f7
+Core sample: 7,757 observations, 164 countries, 1965--2022
+
+1) Energy accounting identity check
+{
+  "n": 7757,
+  "countries": 164,
+  "corr_reported_vs_reconstructed": 0.9999999821209236,
+  "median_abs_log_difference": 0.00017623277586897856,
+  "p95_abs_log_difference": 0.0009556744916898063,
+  "max_abs_log_difference": 0.009621589940054687,
+  "interpretation": "internal consistency check; not an independent energy-accounting method"
+}
+
+2) Repeated long-difference windows
+ window_years  pairs  countries    Theta  se_Theta  gbar_1990    gamma  se_gamma       gy  time_series_margin  se_margin  threshold_2022  se_threshold_delta  SSR_with_start_year_FE  optimizer_success
+           10   6115        164 1.022507  0.196707  23.415707 0.035020  0.009618 0.022113            0.036306   0.007483        4.650262            1.347203              842.601489               True
+           15   5295        164 1.024033  0.206606  22.095742 0.032425  0.009646 0.022113            0.033735   0.007204        5.131505            1.561401              975.404623               True
+           20   4481        162 1.145781  0.219374  21.737426 0.024343  0.008123 0.022113            0.031115   0.007262        7.088654            2.123440             1053.581490               True
+
+3) Baseline coal-emissions exposure event study (proxy, not electricity exposure)
+outcome  pretrend_joint_chi2  df  p_value                                           exposure_definition
+   lnCI            15.883839   4 0.003179 1985-1989 mean coal CO2 / total territorial CO2; standardized
+   lnEI             7.831303   4 0.097957 1985-1989 mean coal CO2 / total territorial CO2; standardized
+   lnPy             1.700499   4 0.790627 1985-1989 mean coal CO2 / total territorial CO2; standardized
+outcome    period      coef       se      lo95      hi95    N  countries
+   lnCI 1965-1969 -0.078445 0.071411 -0.218410  0.061520 5809        115
+   lnCI 1970-1974 -0.118994 0.037204 -0.191915 -0.046074 5809        115
+   lnCI 1975-1979 -0.107263 0.029876 -0.165820 -0.048705 5809        115
+   lnCI 1980-1984 -0.012978 0.016714 -0.045736  0.019781 5809        115
+   lnCI 1990-1994 -0.015241 0.026201 -0.066595  0.036113 5809        115
+   lnCI 1995-1999 -0.036643 0.026527 -0.088636  0.015350 5809        115
+   lnCI 2000-2004 -0.046148 0.017092 -0.079649 -0.012648 5809        115
+   lnCI 2005-2009 -0.032196 0.018412 -0.068284  0.003892 5809        115
+   lnCI 2010-2014 -0.032189 0.019205 -0.069832  0.005453 5809        115
+   lnCI 2015-2019 -0.031097 0.022298 -0.074802  0.012608 5809        115
+   lnCI 2020-2022 -0.050589 0.024238 -0.098096 -0.003083 5809        115
+
+4) Territorial vs consumption-based emissions and trade balance
+ outcome  income_linear  se_linear  income_quadratic  se_quadratic    N  countries
+lnP_terr       1.340119   0.198911         -0.200672      0.026654 3900        119
+lnP_cons       1.300513   0.177212         -0.185219      0.022478 3900        119
+income_quartile  countries  territorial_log_change  consumption_log_change  cons_minus_terr  net_import_share_change
+             Q1         30                0.891215                1.016276         0.125061                 0.187687
+             Q2         29                0.346177                0.595730         0.249553                 0.298221
+             Q3         29                0.003142                0.181041         0.177899                 0.377431
+             Q4         30               -0.301191               -0.159909         0.141282                 0.270624
+{
+  "N": 3900,
+  "countries": 119,
+  "corr_trade_balance": 0.9999999999905258,
+  "max_abs_trade_identity_error_Mt": 0.0020000000005211405,
+  "mean_trade_balance_share": 0.25610110071949443,
+  "median_trade_balance_share": 0.12873302383957247,
+  "country_changes_n": 118
+}
+
+Outputs written to /tmp/rep/ekc_replication_v14_44/output/v1432/extensions

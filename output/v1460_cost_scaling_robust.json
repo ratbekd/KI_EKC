@@ -1,0 +1,164 @@
+{
+ "wind_installed": {
+  "usd": {
+   "b": 0.019,
+   "se": 0.028,
+   "n": 695,
+   "countries": 45
+  },
+  "usd_on_market_income": {
+   "b": 0.016,
+   "se": 0.017,
+   "n": 695
+  },
+  "within_countryFE": {
+   "b": -0.377,
+   "se": 0.109,
+   "n": 695,
+   "countries": 45
+  },
+  "between": {
+   "b": -0.007,
+   "se": 0.027,
+   "n": 45
+  },
+  "drop_CHN_IND": {
+   "b": -0.029,
+   "se": 0.023,
+   "n": 633,
+   "countries": 43
+  },
+  "income_range_k": [
+   1.1,
+   86.4
+  ],
+  "main_markets_only": {
+   "b": 0.067,
+   "se": 0.023,
+   "n": 431,
+   "countries": 15
+  },
+  "smaller_markets_only": {
+   "b": -0.021,
+   "se": 0.022,
+   "n": 264,
+   "countries": 30
+  }
+ },
+ "solar_installed": {
+  "usd": {
+   "b": 0.16,
+   "se": 0.061,
+   "n": 188,
+   "countries": 15
+  },
+  "usd_on_market_income": {
+   "b": 0.105,
+   "se": 0.038,
+   "n": 188
+  },
+  "within_countryFE": {
+   "b": -0.323,
+   "se": 0.274,
+   "n": 188,
+   "countries": 15
+  },
+  "between": {
+   "b": 0.159,
+   "se": 0.064,
+   "n": 15
+  },
+  "drop_CHN_IND": {
+   "b": 0.007,
+   "se": 0.126,
+   "n": 160,
+   "countries": 13
+  },
+  "income_range_k": [
+   4.3,
+   57.1
+  ]
+ },
+ "wind_lcoe": {
+  "usd": {
+   "b": -0.014,
+   "se": 0.031,
+   "n": 769,
+   "countries": 45
+  },
+  "usd_on_market_income": {
+   "b": -0.011,
+   "se": 0.02,
+   "n": 769
+  },
+  "within_countryFE": {
+   "b": -0.227,
+   "se": 0.185,
+   "n": 769,
+   "countries": 45
+  },
+  "between": {
+   "b": -0.021,
+   "se": 0.035,
+   "n": 45
+  },
+  "drop_CHN_IND": {
+   "b": -0.006,
+   "se": 0.043,
+   "n": 707,
+   "countries": 43
+  },
+  "income_range_k": [
+   1.1,
+   86.4
+  ]
+ },
+ "solar_lcoe": {
+  "usd": {
+   "b": 0.187,
+   "se": 0.055,
+   "n": 188,
+   "countries": 15
+  },
+  "usd_on_market_income": {
+   "b": 0.11,
+   "se": 0.038,
+   "n": 188
+  },
+  "within_countryFE": {
+   "b": -0.448,
+   "se": 0.168,
+   "n": 188,
+   "countries": 15
+  },
+  "between": {
+   "b": 0.2,
+   "se": 0.061,
+   "n": 15
+  },
+  "drop_CHN_IND": {
+   "b": 0.039,
+   "se": 0.101,
+   "n": 160,
+   "countries": 13
+  },
+  "income_range_k": [
+   4.3,
+   57.1
+  ]
+ },
+ "wind_capacity_factor": {
+  "usd": {
+   "b": -0.018,
+   "se": 0.037,
+   "n": 691,
+   "countries": 45
+  }
+ },
+ "coverage_2015": {
+  "irena_median_income_k": 21.6,
+  "all_median_income_k": 11.9,
+  "irena_countries": 45,
+  "irena_below_5k": 2
+ }
+}

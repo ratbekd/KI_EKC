@@ -1,0 +1,2 @@
+n,countries,corr_reported_vs_reconstructed,median_abs_log_difference,p95_abs_log_difference,max_abs_log_difference,interpretation
+7757,164,0.9999999821209236,0.00017623277586897856,0.0009556744916898063,0.009621589940054687,internal consistency check; not an independent energy-accounting method

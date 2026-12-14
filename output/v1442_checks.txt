@@ -1,0 +1,10 @@
+1. Between-country slopes on mean ln y
+   All countries (164 countries) lnEI: 0.447 (0.037)
+   All countries (164 countries) lnCI: -0.039 (0.021)
+   High income (43 countries) lnEI: 0.184 (0.199)
+   High income (43 countries) lnCI: -0.134 (0.140)
+2. Annual first differences
+   d ln y: -0.6467 (0.2009)
+   drift 1966-89: 0.0149 (0.0046)
+   drift 1990-2007: 0.0013 (0.0058)
+   drift 2008-22: 0.0017 (0.0038)

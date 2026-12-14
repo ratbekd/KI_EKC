@@ -1,0 +1,7 @@
+Sample: 7757 obs, 164 countries
+    specification         SSR    N  countries  success  tau   thetaE      muE       gammaE  se_thetaE  se_gammaE   thetaC      muC   gammaC  se_thetaC  se_gammaC  observations  tau_common  se_tau_common     tauE     tauC  se_tauE  se_tauC
+      fixed_tau_1 1320.578539 7757        164     True  1.0 1.608732 3.810838 2.224634e-15   0.671475   0.007732 0.658013 5.424550 0.044604   0.508136   0.016461        7757.0         NaN            NaN      NaN      NaN      NaN      NaN
+  common_tau_free 1319.168925 7757        164     True  NaN 1.028048 2.954961 4.834303e-17   0.344411   0.007790 0.316214 4.047821 0.042175   0.207237   0.017146           NaN    0.667479       0.340682      NaN      NaN      NaN      NaN
+separate_tau_free 1319.168363 7757        164     True  NaN 1.030605 2.959122 4.529260e-14   0.400831   0.007842 0.309659 4.010709 0.042106   0.180076   0.017953           NaN         NaN            NaN 0.669651 0.654531 0.415213 0.323353
+         null  log_tau_difference  se_log_difference  Wald_chi2  p_value  SSR_common_tau  SSR_separate_tau  SSR_reduction
+tau_E = tau_C            0.022837           0.866036   0.000695 0.978963     1319.168925       1319.168363       0.000562

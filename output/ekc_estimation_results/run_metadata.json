@@ -1,0 +1,12 @@
+{
+  "input_file": "../data/owid-co2-data.csv",
+  "sha256": "300fb68fe6b0d514ed7f5cf773df77d7e24a495438d84b76e2f39eba1584a0f7",
+  "rows": 7757,
+  "countries": 164,
+  "years": [
+    1965,
+    2022
+  ],
+  "bootstrap_draws": 999,
+  "owid_legacy_url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv"
+}

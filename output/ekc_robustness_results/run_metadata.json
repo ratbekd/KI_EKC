@@ -1,0 +1,5 @@
+{
+  "input_file": "../data/owid-co2-data.csv",
+  "sha256": "300fb68fe6b0d514ed7f5cf773df77d7e24a495438d84b76e2f39eba1584a0f7",
+  "min_years_per_country": 15
+}

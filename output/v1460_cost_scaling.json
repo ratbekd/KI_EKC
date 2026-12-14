@@ -1,0 +1,165 @@
+{
+ "wind": {
+  "usd": {
+   "b": 0.019,
+   "se": 0.028,
+   "n": 695,
+   "countries": 45
+  },
+  "ppp": {
+   "b": -0.341,
+   "se": 0.036,
+   "n": 695,
+   "countries": 45
+  },
+  "usd_2010on": {
+   "b": 0.033,
+   "se": 0.044,
+   "n": 468,
+   "countries": 45
+  },
+  "ppp_2010on": {
+   "b": -0.319,
+   "se": 0.047,
+   "n": 468,
+   "countries": 45
+  },
+  "usd_countryFE": {
+   "b": -0.377,
+   "se": 0.109,
+   "n": 695,
+   "countries": 45
+  }
+ },
+ "solar": {
+  "usd": {
+   "b": 0.16,
+   "se": 0.061,
+   "n": 188,
+   "countries": 15
+  },
+  "ppp": {
+   "b": -0.28,
+   "se": 0.072,
+   "n": 188,
+   "countries": 15
+  },
+  "usd_2010on": {
+   "b": 0.16,
+   "se": 0.061,
+   "n": 188,
+   "countries": 15
+  },
+  "ppp_2010on": {
+   "b": -0.28,
+   "se": 0.072,
+   "n": 188,
+   "countries": 15
+  },
+  "usd_countryFE": {
+   "b": -0.323,
+   "se": 0.274,
+   "n": 188,
+   "countries": 15
+  }
+ },
+ "pooled_lnc": {
+  "b": 0.039,
+  "se": 0.031,
+  "n": 883,
+  "countries": 45
+ },
+ "pooled_lnc_ppp": {
+  "b": -0.332,
+  "se": 0.035,
+  "n": 883,
+  "countries": 45
+ },
+ "solar_components": {
+  "bos_hardware": {
+   "usd": {
+    "b": 0.077,
+    "se": 0.11,
+    "n": 30,
+    "countries": 15
+   },
+   "ppp": {
+    "b": -0.277,
+    "se": 0.104,
+    "n": 30,
+    "countries": 15
+   }
+  },
+  "installation": {
+   "usd": {
+    "b": 0.424,
+    "se": 0.172,
+    "n": 30,
+    "countries": 15
+   },
+   "ppp": {
+    "b": 0.071,
+    "se": 0.126,
+    "n": 30,
+    "countries": 15
+   }
+  },
+  "installation_soft": {
+   "usd": {
+    "b": 0.161,
+    "se": 0.128,
+    "n": 30,
+    "countries": 15
+   },
+   "ppp": {
+    "b": -0.192,
+    "se": 0.146,
+    "n": 30,
+    "countries": 15
+   }
+  },
+  "module_inverter": {
+   "usd": {
+    "b": -0.008,
+    "se": 0.076,
+    "n": 30,
+    "countries": 15
+   },
+   "ppp": {
+    "b": -0.361,
+    "se": 0.128,
+    "n": 30,
+    "countries": 15
+   }
+  },
+  "soft": {
+   "usd": {
+    "b": 0.011,
+    "se": 0.136,
+    "n": 30,
+    "countries": 15
+   },
+   "ppp": {
+    "b": -0.342,
+    "se": 0.185,
+    "n": 30,
+    "countries": 15
+   }
+  },
+  "total": {
+   "usd": {
+    "b": 0.078,
+    "se": 0.089,
+    "n": 30,
+    "countries": 15
+   },
+   "ppp": {
+    "b": -0.275,
+    "se": 0.12,
+    "n": 30,
+    "countries": 15
+   }
+  }
+ },
+ "solar_components_share_nontraded": 0.406
+}

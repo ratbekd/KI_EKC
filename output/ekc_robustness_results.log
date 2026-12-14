@@ -1,0 +1,40 @@
+
+[All countries] N=7,757; countries=164; g_y=0.0221
+                                                fixed effects                  CCE
+  Theta (Panel A)                             1.7349 (0.5468)      3.4999 (4.9496)
+  gamma (Panel A)                             0.0253 (0.0068)      0.0159 (0.0099)
+  Theta(g_y+gamma)-g_y                        0.0602 (0.0253)      0.1110 (0.1774)
+  theta_E                                     1.0097 (0.2886)      2.9006 (2.0234)
+  theta_C                                     0.0455 (0.0143)      0.0113 (0.0267)
+  gamma_E                                     0.0047 (0.0069)      0.0000 (0.0083)
+  gamma_C                                     0.0924 (0.0239)      0.0767 (0.0287)
+  sum theta_j(g_y+gamma_j)-g_y                0.0101 (0.0060)      0.0431 (0.0424)
+  2022 threshold (activity-specific)         19.3367 (8.3665)    45.4013 (25.7874)
+  theta_E/Theta                                         0.957                0.996
+  CD statistic, lnPy                                    19.35                 5.20
+  mean |rho|, lnPy                                      0.454                0.283
+  CD statistic, lnEI                                    12.33                11.76
+  mean |rho|, lnEI                                      0.496                0.297
+  CD statistic, lnCI                                     8.96                 2.10
+  mean |rho|, lnCI                                      0.321                0.230
+
+[High income] N=2,306; countries=43; g_y=0.0256
+                                                fixed effects                  CCE
+  Theta (Panel A)                             1.8073 (0.5821)      0.6009 (0.2162)
+  gamma (Panel A)                             0.0229 (0.0057)      0.0068 (0.0097)
+  Theta(g_y+gamma)-g_y                        0.0622 (0.0254)     -0.0061 (0.0111)
+  theta_E                                     1.4084 (0.5468)      0.5747 (0.2893)
+  theta_C                                     0.0859 (0.0749)      0.0010 (0.2259)
+  gamma_E                                     0.0010 (0.0085)      0.0000 (0.0149)
+  gamma_C                                     0.0803 (0.0767)      0.0000 (6.2662)
+  sum theta_j(g_y+gamma_j)-g_y                0.0210 (0.0141)     -0.0109 (0.0062)
+  2022 threshold (activity-specific)        19.4329 (10.9351)            nan (nan)
+  theta_E/Theta                                         0.942                0.998
+  CD statistic, lnPy                                    16.22                11.38
+  mean |rho|, lnPy                                      0.478                0.304
+  CD statistic, lnEI                                    32.15                 7.35
+  mean |rho|, lnEI                                      0.529                0.277
+  CD statistic, lnCI                                     8.14                12.28
+  mean |rho|, lnCI                                      0.401                0.267
+
+Wrote ../output/ekc_robustness_results/robustness_summary.csv

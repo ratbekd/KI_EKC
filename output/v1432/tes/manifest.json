@@ -1,0 +1,14 @@
+{
+  "official_tes_column": "total_energy_twh",
+  "official_tes_units": "VERIFY TWh against official metadata",
+  "sample_n": 3760,
+  "countries": 164,
+  "start": 2000,
+  "end": 2022,
+  "tes_legacy_ratio_median": 0.9999880388973588,
+  "sha256": {
+    "owid_energy_official_TES.csv": "9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de",
+    "owid-co2-data.csv": "300fb68fe6b0d514ed7f5cf773df77d7e24a495438d84b76e2f39eba1584a0f7",
+    "owid-energy-data.csv": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76"
+  }
+}

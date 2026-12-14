@@ -1,0 +1,53 @@
+/tmp/rep/ekc_replication_v14_44/code/from_v14_32/heterogeneity.py:22: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  fit=smf.ols(form,d).fit(cov_type='cluster',cov_kwds={'groups':d.iso_code})
+/tmp/rep/ekc_replication_v14_44/code/from_v14_32/heterogeneity.py:22: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  fit=smf.ols(form,d).fit(cov_type='cluster',cov_kwds={'groups':d.iso_code})
+/tmp/rep/ekc_replication_v14_44/code/from_v14_32/heterogeneity.py:22: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  fit=smf.ols(form,d).fit(cov_type='cluster',cov_kwds={'groups':d.iso_code})
+/tmp/rep/ekc_replication_v14_44/code/from_v14_32/heterogeneity.py:22: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  fit=smf.ols(form,d).fit(cov_type='cluster',cov_kwds={'groups':d.iso_code})
+              outcome                 term      coef       se            p    n  countries
+            ln_EI_TES time:C(income_q)[Q1]  0.143940 0.088845 1.052064e-01 3726        162
+            ln_EI_TES time:C(income_q)[Q2]  0.150371 0.080924 6.314513e-02 3726        162
+            ln_EI_TES time:C(income_q)[Q3]  0.097199 0.079084 2.190488e-01 3726        162
+            ln_EI_TES time:C(income_q)[Q4]  0.080555 0.080564 3.173620e-01 3726        162
+            ln_EI_TES         time:fossil0  0.000001 0.000490 9.976693e-01 3726        162
+            ln_EI_TES             time:ci0  0.075460 0.048826 1.222253e-01 3726        162
+            ln_EI_TES             time:ei0 -0.187293 0.029055 1.146873e-10 3726        162
+   ln_EI_TES_longdiff    C(income_q)[T.Q2]  0.002780 0.005010 5.790026e-01  162        162
+   ln_EI_TES_longdiff    C(income_q)[T.Q3] -0.001973 0.004689 6.739015e-01  162        162
+   ln_EI_TES_longdiff    C(income_q)[T.Q4] -0.004642 0.005110 3.636801e-01  162        162
+   ln_EI_TES_longdiff          init_fossil  0.000023 0.000051 6.553943e-01  162        162
+         ln_EI_legacy time:C(income_q)[Q1]  0.097945 0.081631 2.301974e-01 3726        162
+         ln_EI_legacy time:C(income_q)[Q2]  0.094370 0.072778 1.947436e-01 3726        162
+         ln_EI_legacy time:C(income_q)[Q3]  0.061819 0.069442 3.733403e-01 3726        162
+         ln_EI_legacy time:C(income_q)[Q4]  0.058556 0.069826 4.016949e-01 3726        162
+         ln_EI_legacy         time:fossil0  0.000118 0.000451 7.940724e-01 3726        162
+         ln_EI_legacy             time:ci0  0.065172 0.042745 1.273397e-01 3726        162
+         ln_EI_legacy             time:ei0 -0.184929 0.028482 8.420240e-11 3726        162
+ln_EI_legacy_longdiff    C(income_q)[T.Q2]  0.001002 0.005113 8.446465e-01  162        162
+ln_EI_legacy_longdiff    C(income_q)[T.Q3] -0.001235 0.004713 7.933764e-01  162        162
+ln_EI_legacy_longdiff    C(income_q)[T.Q4] -0.002133 0.005162 6.794592e-01  162        162
+ln_EI_legacy_longdiff          init_fossil  0.000016 0.000046 7.244622e-01  162        162
+            ln_CI_TES time:C(income_q)[Q1] -0.372538 0.084610 1.067630e-05 3726        162
+            ln_CI_TES time:C(income_q)[Q2] -0.425304 0.082581 2.602539e-07 3726        162
+            ln_CI_TES time:C(income_q)[Q3] -0.444470 0.080911 3.944689e-08 3726        162
+            ln_CI_TES time:C(income_q)[Q4] -0.565927 0.077955 3.880353e-13 3726        162
+            ln_CI_TES         time:fossil0  0.000745 0.000401 6.277350e-02 3726        162
+            ln_CI_TES             time:ci0 -0.280005 0.049875 1.976026e-08 3726        162
+            ln_CI_TES             time:ei0  0.012292 0.020688 5.524101e-01 3726        162
+   ln_CI_TES_longdiff    C(income_q)[T.Q2] -0.006254 0.002758 2.336307e-02  162        162
+   ln_CI_TES_longdiff    C(income_q)[T.Q3] -0.009268 0.002536 2.572815e-04  162        162
+   ln_CI_TES_longdiff    C(income_q)[T.Q4] -0.021433 0.003427 3.987627e-10  162        162
+   ln_CI_TES_longdiff          init_fossil  0.000083 0.000038 2.986041e-02  162        162
+         ln_CI_legacy time:C(income_q)[Q1] -0.326542 0.077998 2.832582e-05 3726        162
+         ln_CI_legacy time:C(income_q)[Q2] -0.369303 0.075093 8.745791e-07 3726        162
+         ln_CI_legacy time:C(income_q)[Q3] -0.409090 0.072298 1.528123e-08 3726        162
+         ln_CI_legacy time:C(income_q)[Q4] -0.543928 0.068445 1.911929e-15 3726        162
+         ln_CI_legacy         time:fossil0  0.000629 0.000363 8.295794e-02 3726        162
+         ln_CI_legacy             time:ci0 -0.269716 0.044859 1.826891e-09 3726        162
+         ln_CI_legacy             time:ei0  0.009928 0.020003 6.196769e-01 3726        162
+ln_CI_legacy_longdiff    C(income_q)[T.Q2] -0.004900 0.003161 1.211119e-01  162        162
+ln_CI_legacy_longdiff    C(income_q)[T.Q3] -0.010609 0.002511 2.385330e-05  162        162
+ln_CI_legacy_longdiff    C(income_q)[T.Q4] -0.024372 0.003199 2.558928e-14  162        162
+ln_CI_legacy_longdiff          init_fossil  0.000090 0.000037 1.349468e-02  162        162

@@ -1,0 +1,35 @@
+BASELINE [1.00965720e+00 4.54582256e-02 1.19116622e+01 1.77033333e+00
+ 4.67864595e-03 9.23666734e-02] True gy 0.022112505550356664
+completed 25
+completed 50
+completed 75
+completed 100
+completed 125
+completed 150
+completed 175
+{
+  "draws": 199,
+  "converged": 199,
+  "bound_draws": 64,
+  "margin_baseline": 0.010141393783904402,
+  "threshold_baseline": 19.335247033889814,
+  "margin_ci": [
+    2.9267144672138015e-05,
+    0.031729821648882044
+  ],
+  "margin_positive_share": 0.9748743718592965,
+  "finite_positive_threshold_share": 0.9748743718592965,
+  "threshold_conditional_ci": [
+    5.917216755906533,
+    53.276851634019074
+  ],
+  "parameters": [
+    1.0096571993508399,
+    0.045458225564951535,
+    11.911662218202048,
+    1.7703333318949837,
+    0.00467864595463421,
+    0.09236667338090933
+  ],
+  "mean_income_growth": 0.022112505550356664
+}

@@ -1,0 +1,24 @@
+{
+  "energy_file": "../data/owid-energy-data.csv",
+  "energy_sha256": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76",
+  "activation_file": "../output/v1432/system_dispersion/fitted_activity_activation_shares.csv",
+  "activation_sha256": "145fe7726b6efb3cfabf91bd032dcaf2132ca5dfae1750ac85cb2451419fd969",
+  "legacy_co2_file": "../data/owid-co2-data.csv",
+  "legacy_co2_sha256": "300fb68fe6b0d514ed7f5cf773df77d7e24a495438d84b76e2f39eba1584a0f7",
+  "energy_rows_1980_2022": 9171,
+  "energy_activation_overlap_rows": 5358,
+  "overlap_countries": 164,
+  "energy_years": [
+    1980,
+    2022
+  ],
+  "lead_horizons": [
+    5,
+    10
+  ],
+  "preperiod_training_end": 1999,
+  "preperiod_tau_fixed": 1.0,
+  "shares_unit": "percentage points 0-100",
+  "all_regressions": "country and year fixed effects; country-clustered SE; cubic log income controls",
+  "interpretation": "descriptive/predictive associations only; no causal interpretation"
+}
